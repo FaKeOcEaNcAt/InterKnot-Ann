@@ -1,7 +1,101 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-11-21T08:49:28+08:00",
+  "last_changed_sync": "2026-11-24T08:21:48+08:00",
   "items": [
+    {
+      "id": "mihoyo-167421",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「数据悬赏-实战模拟」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/11/25 04:00 至 2026/11/30 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/11/25 04:00 ~ 2026/11/30 03:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "在主线第一章「猫的失物」中解锁「实战模拟室」后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「数据悬赏-实战模拟」活动期间，绳匠进入「实战模拟室」，选择任意怪物卡并成功通过挑战，即可获得双倍奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，每日可增益5张怪物卡，增益效果将在每日04:00重置。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-23T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167421",
+      "is_pinned": false,
+      "content_hash": "68cb60ec466c4f26d11a3172b63d77fa99ae89edb047b1618b9d75e21cb8f142",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167413",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「数据悬赏-实战模拟」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/11/25 04:00 至 2026/11/30 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/11/25 04:00（服务器时间） ~ 2026/11/30 03:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "在主线第一章「猫的失物」中解锁「实战模拟室」后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「数据悬赏-实战模拟」活动期间，绳匠进入「实战模拟室」，选择任意怪物卡并成功通过挑战，即可获得双倍奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，每日可增益5张怪物卡，增益效果将在每日04:00（服务器时间）重置。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-23T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167413",
+      "is_pinned": false,
+      "content_hash": "78a6894cbca828d8279798d9a739c80d740962b999aad524814024ef8a7ac5f3",
+      "ingest": "feed"
+    },
     {
       "id": "mihoyo-167406",
       "source": "mihoyo",
