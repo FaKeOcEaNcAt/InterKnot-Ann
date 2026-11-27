@@ -1,7 +1,92 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-11-24T08:21:48+08:00",
+  "last_changed_sync": "2026-11-27T16:20:52+08:00",
   "items": [
+    {
+      "id": "mihoyo-167481",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "新品情报丨《绝区零》2026 FES周边线上开售",
+      "category": "event",
+      "summary": "活动时段：2026/12/4 20:00 至 2026/12/24 23:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠，天猫「绝区零三Z官方旗舰店」、米游社「绝区零」商城、抖音「绝区零周边旗舰店」将于12月4日20:00开启「重返天空的旅程」周边上新活动！"
+        },
+        {
+          "type": "paragraph",
+          "text": "本次上新活动包含模玩类新品「LIMEPIE系列」艾莲·乔 1/8手办 丽都时装-家政日常Ver.、「GSC粘土人手办」南宫羽。「咔嚓留影系列mini相机盲盒」重磅上架，同时推出「Bangboo Standee系列 酷酷邦布手办盲盒第三弹」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "「幕间光影系列」全新推出多款周边，包含马口铁徽章、金属徽章以及贝壳光亚克力多层摆件。「不可售影像系列」马口铁徽章盲盒也同步上新！同时，「时光调频系列」第三弹、「绳网精选系列」第二弹&第三弹周边也将开启贩售。「立绘系列」、「影画系列」、「丽都系列」也有新品上架！"
+        },
+        {
+          "type": "paragraph",
+          "text": "另外，本期还将开启《绝区零》2026 FES专区「布梦嘉年华系列」的线上贩售，包含随行斜挎包&刺绣装饰魔术贴套组、Q版罐头马口铁徽章、亚克力立牌&立体旋转亚克力地台等多款周边~"
+        },
+        {
+          "type": "paragraph",
+          "text": "届时店铺还将开放「阵营系列」天琴座 耀嘉音 1/7手办、「GSC粘土人手办」莱特的补款通道，以及「阵营系列」刑侦特勤组 简·杜 1/7手办、「阵营系列」天琴座 伊芙琳·舒瓦利耶 1/7手办、「Gift+系列」星见雅 1/8手办 游园熠刻Ver.、「GSC粘土人手办」雨果·维拉德、「BiggieAgents 大大代理人」35cm坐姿毛绒玩偶 雨果/薇薇安的全款购买通道。"
+        },
+        {
+          "type": "paragraph",
+          "text": "上新期间，店铺将同步开启满减优惠、消费满赠等福利活动，具体活动细则详见店铺首页说明。"
+        },
+        {
+          "type": "paragraph",
+          "text": "期待绳匠的光临！"
+        },
+        {
+          "type": "paragraph",
+          "text": "▼活动时间"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/4 20:00至2026/12/24 23:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "▼店铺指路"
+        },
+        {
+          "type": "paragraph",
+          "text": "天猫「绝区零三Z官方旗舰店」"
+        },
+        {
+          "type": "paragraph",
+          "text": "淘宝App搜索：绝区零三Z官方旗舰店"
+        },
+        {
+          "type": "paragraph",
+          "text": "米游社「绝区零」"
+        },
+        {
+          "type": "paragraph",
+          "text": "米游社App-我的-米游铺-绝区零"
+        },
+        {
+          "type": "paragraph",
+          "text": "抖音「绝区零周边旗舰店」"
+        },
+        {
+          "type": "paragraph",
+          "text": "抖音App搜索：绝区零周边旗舰店"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到新艾利都！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-27T12:30:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167481",
+      "is_pinned": false,
+      "content_hash": "f5f3bf1ac57187a1322342b48daf96d4476fd3042f723a058a7dd53cec8d215b",
+      "ingest": "feed"
+    },
     {
       "id": "mihoyo-167421",
       "source": "mihoyo",
