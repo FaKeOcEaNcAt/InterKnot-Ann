@@ -1,7 +1,1639 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-11-27T16:20:52+08:00",
+  "last_changed_sync": "2026-11-30T21:29:31+08:00",
   "items": [
+    {
+      "id": "mihoyo-167543",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「戏梦不知归处」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/12 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/12 03:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥20级，完成主线第一章·幕间后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动开启后，绳匠将与卡芙卡和知更鸟一起，完成剧集《预言落幕之前》的拍摄。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※推荐完成主线第三季第五章「长日终尽」以获得最佳体验。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动常驻说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 包含[丽都纪事]标签的活动，在活动时限结束后将收录至[活动]-[菲林进度]-[菲林指南]，绳匠可于[菲林指南]中继续体验活动内容。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动结束后将无法领取限时奖励，请注意活动时限，及时领取。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T19:30:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167543",
+      "is_pinned": false,
+      "content_hash": "f57cb77f2a0095343ec61579043ca85cc810211add4a4d9efa07191b3651afee",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167527",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「戏梦不知归处」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/12 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/12 03:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥20级，完成主线第一章·幕间后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动开启后，绳匠将与卡芙卡和知更鸟一起，完成剧集《预言落幕之前》的拍摄。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※推荐完成主线第三季第五章「长日终尽」以获得最佳体验。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动常驻说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 包含[丽都纪事]标签的活动，在活动时限结束后将收录至[活动]-[菲林进度]-[菲林指南]，绳匠可于[菲林指南]中继续体验活动内容。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动结束后将无法领取限时奖励，请注意活动时限，及时领取。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T19:30:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167527",
+      "is_pinned": false,
+      "content_hash": "a1813406f58f537223f3613884ea0c09c35e155e9c9d286062012018f61fe48b",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167542",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "新剧情：主线第三季第五章 「长日终尽」",
+      "category": "other",
+      "summary": "这条资讯来自《绝区零》官网。完整内容请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "新剧情：主线第三季第五章 「长日终尽」"
+        },
+        {
+          "type": "paragraph",
+          "text": "——愿天空澄澈，灯塔长明。"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳匠完成相应的前置剧情后，即可解锁主线第三季第五章 「长日终尽」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【开放时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后永久开放。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【开放条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "完成主线第三季第四章「重返天空的旅程」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※主线第三季内容支持在主线第一季第一章·幕间完成晋升后，通过「超前点映」功能提前体验。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T19:10:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167542",
+      "is_pinned": false,
+      "content_hash": "225f10bc25518abc5480f0b3083d47995567a8f1c9923d09f38e754e76ee9479",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167507",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "新剧情：主线第三季第五章 「长日终尽」",
+      "category": "other",
+      "summary": "这条资讯来自《绝区零》官网。完整内容请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "——愿天空澄澈，灯塔长明。"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳匠完成相应的前置剧情后，即可解锁主线第三季第五章 「长日终尽」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【开放时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后永久开放。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【开放条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "完成主线第三季第四章「重返天空的旅程」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※主线第三季内容支持在主线第一季第一章·幕间完成晋升后，通过「超前点映」功能提前体验。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T19:10:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167507",
+      "is_pinned": false,
+      "content_hash": "49b91c7390b49cdc9099b79454dfe0a5b29190e1dfaecb7c810e554a6bdee32f",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167541",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "3.4版本「商城」上新说明",
+      "category": "other",
+      "summary": "这条资讯来自《绝区零》官网。完整内容请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后，「商城」好物上新！"
+        },
+        {
+          "type": "paragraph",
+          "text": "一、「今日穿搭」代理人时装上新"
+        },
+        {
+          "type": "paragraph",
+          "text": "【时装「挽昼·晴夜闲游」】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 折扣时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 时装价格：折扣期间时装售价为2680菲林底片，限时折扣结束后恢复为3280菲林底片，上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【时装[知更鸟·银河律动]】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 折扣时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 时装价格：折扣期间时装售价为1350菲林底片，限时折扣结束后恢复为1680菲林底片，上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 时装购买后可以前往代理人的「穿搭」界面查看。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 尚未拥有挽昼和知更鸟的绳匠依然可以购买时装，购买后可在代理人的「穿搭」界面中查看时装。"
+        },
+        {
+          "type": "paragraph",
+          "text": "二、「礼包商店」礼包上新"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「星月漫步」限定礼盒】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包价格：3.4版本期间限时上架商城，期间可享受限时75折优惠，售价为2980菲林底片。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：包含挽昼时装「晴夜闲游」、挽昼专属偕行体验「此梦同游」、时装专属悠游动作「有『布』共赏」、专属称号「恩娜妲」、专属头像「红茶考论」、「糖果考论」、「甜点考论」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「星月漫步」特别补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包价格：3.4版本期间限时上架商城，售价为700菲林底片。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：包含挽昼专属偕行体验「此梦同游」、时装专属悠游动作「有『布』共赏」、专属称号「恩娜妲」、专属头像「红茶考论」、「糖果考论」、「甜点考论」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 「星月漫步」限定礼盒、「星月漫步」特别补给、时装「挽昼·晴夜闲游」单品折扣为不同优惠方案，不可同享。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「盛景邀约」限定礼盒】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：加密母带*10、丁尼*100000"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购2次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「重映邀约」限定礼盒】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：加密母带*10、丁尼*100000"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：绳匠处于特定回归状态期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "*该礼盒为回归绳匠限定：流失≥84天后回归游戏，且3.4版本更新后仍处于回归状态的绳匠可购买。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【驱动调律补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：调律校音器*1、谐振核心仪*1、高保真母盘*60"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购2次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【以太电池补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：以太电池*10"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购5次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【储值电卡补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：储值电卡*10"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购3次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "三、【启明寻光奖券】上架"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：购买后21日内累计登录10日共可获得菲林底片*240、菲林*760、原装芯片*60、丁尼*360000。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "四、【「空洞初探」特别补给】上架"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：购买后10天内累计登录5天共可获得菲林底片*120、菲林*480、以太电池*5。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "*该补给为新手绳匠限定：3.4版本更新后创建账号的新手绳匠，在解锁商城功能后即可购买。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 详细规则请前往游戏内「商城」查看。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T19:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167541",
+      "is_pinned": false,
+      "content_hash": "ccb14f17a582bbee33b4bb674103557f116fe9a382b15d208e9737827e43f948",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167506",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "3.4版本「商城」上新说明",
+      "category": "other",
+      "summary": "这条资讯来自《绝区零》官网。完整内容请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后，「商城」好物上新！"
+        },
+        {
+          "type": "paragraph",
+          "text": "一、「今日穿搭」代理人时装上新"
+        },
+        {
+          "type": "paragraph",
+          "text": "【时装「挽昼·晴夜闲游」】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 折扣时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 时装价格：折扣期间时装售价为2680菲林底片，限时折扣结束后恢复为3280菲林底片，上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【时装[知更鸟·银河律动]】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 折扣时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 时装价格：折扣期间时装售价为1350菲林底片，限时折扣结束后恢复为1680菲林底片，上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 时装购买后可以前往代理人的「穿搭」界面查看。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 尚未拥有挽昼和知更鸟的绳匠依然可以购买时装，购买后可在代理人的「穿搭」界面中查看时装。"
+        },
+        {
+          "type": "paragraph",
+          "text": "二、「礼包商店」礼包上新"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「星月漫步」限定礼盒】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包价格：3.4版本期间限时上架商城，期间可享受限时75折优惠，售价为2980菲林底片。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：包含挽昼时装「晴夜闲游」、挽昼专属偕行体验「此梦同游」、时装专属悠游动作「有『布』共赏」、专属称号「恩娜妲」、专属头像「红茶考论」、「糖果考论」、「甜点考论」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「星月漫步」特别补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包价格：3.4版本期间限时上架商城，售价为700菲林底片。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：包含挽昼专属偕行体验「此梦同游」、时装专属悠游动作「有『布』共赏」、专属称号「恩娜妲」、专属头像「红茶考论」、「糖果考论」、「甜点考论」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 「星月漫步」限定礼盒、「星月漫步」特别补给、时装「挽昼·晴夜闲游」单品折扣为不同优惠方案，不可同享。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「盛景邀约」限定礼盒】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：加密母带*10、丁尼*100000"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购2次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【「重映邀约」限定礼盒】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：加密母带*10、丁尼*100000"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：绳匠处于特定回归状态期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "*该礼盒为回归绳匠限定：流失≥84天后回归游戏，且3.4版本更新后仍处于回归状态的绳匠可购买。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【驱动调律补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：调律校音器*1、谐振核心仪*1、高保真母盘*60"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购2次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【以太电池补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：以太电池*10"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购5次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【储值电卡补给】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：储值电卡*10"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购3次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "三、【启明寻光奖券】上架"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：3.4版本更新后~2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：购买后21日内累计登录10日共可获得菲林底片*240、菲林*760、原装芯片*60、丁尼*360000。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "四、【「空洞初探」特别补给】上架"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在售时间：永久"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包内容：购买后10天内累计登录5天共可获得菲林底片*120、菲林*480、以太电池*5。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 礼包限购：上架期间限购1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "*该补给为新手绳匠限定：3.4版本更新后创建账号的新手绳匠，在解锁商城功能后即可购买。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 详细规则请前往游戏内「商城」查看。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T19:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167506",
+      "is_pinned": false,
+      "content_hash": "8fb35ff19fd8d33102940df78bb861ca23bdbdaf79477d5aa33d06c42ba419f2",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167525",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「点映返礼」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/13 05:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/13 05:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠购买[菲林底片]、[丽都城募]、现金[礼包]、[绳网会员]等均可获取一定数量的纪念票根，累计获取纪念票根可解锁对应档位奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可获取的纪念票根数量上限为15000。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 纪念票根为活动限时道具，仅可在本次活动期间获取与使用，活动结束后将清空。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【纪念票根换算规则说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "一、「底片选购」换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*60] - 60纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*300] - 300纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*980] - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*1980] - 1980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*3280] - 3280纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*6480] - 6480纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 首充双倍及加赠获取的[菲林底片]不会计入纪念票根获取进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "二、「丽都城募」换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「成长计划」 - 680纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「典藏计划」 - 1280纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「计划升级」 - 780纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "三、「绳网会员」换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「绳网会员」*1 - 300纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 「绳网会员」剩余生效时间≥179天时，将无法续购。"
+        },
+        {
+          "type": "paragraph",
+          "text": "四、现金礼包换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「启明寻光奖券」*1 - 240纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「盛景邀约」限定礼盒 *1 - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「空洞初探」特别补给 *1 - 120纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「重映邀约」限定礼盒 *1 - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「丽都迎新」礼盒*1 - 60纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「诚挚邀约」礼盒*1 - 300纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「青睐邀约」礼盒*1 - 680纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「独家邀约」礼盒*1 - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 菲林底片直购礼包不会计入纪念票根获取进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动奖励】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取300纪念票根：[以太电池]*2"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取1000纪念票根：[调律校音器]*1"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取2000纪念票根：绳匠配饰[夜色魅影]&[夜色魅影]、绳匠配饰[谐律合鸣]&[星海回音]"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取4000纪念票根：[谐振核心仪]*2"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取7000纪念票根，绳匠可以从以下奖励中自选其一：S级音擎[蛛蜕遗歌]、S级音擎[狸法七变化]、S级音擎[福虓炉炉]、S级音擎[心弦夜响]、[音擎主控芯片]*4（可在「珍藏兑换」中兑换S级音擎*1）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取10000纪念票根，绳匠可以从以下奖励中自选其一：S级代理人[柚叶]、S级代理人[橘福福]、S级代理人[伊芙琳]、[特邀请柬]*2（可在「珍藏兑换」中兑换S级代理人*1）；若绳匠在领取前已可唤醒对应代理人的全部意象影画，则无法领取该代理人，需返回重新选择其他奖励"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取15000纪念票根：挽昼主题动态壁纸[静候驰骋]、挽昼主题导览套件[「闪光三重奏」·主题]&[「闪光三重奏」·挂坠]、活动专属动态名片[未眠之昼]"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 活动进度达到指定档位后，绳匠需在活动页面点击领取奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 请绳匠在3.4版本期间及时选择并领取限定S级音擎、限定S级代理人奖励；若绳匠达成奖励条件、但未在活动期间完成选择与领取，活动结束后将统一补发绳匠已达到奖励条件所对应的[音擎主控芯片]*4、[特邀请柬]*2。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【特别说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 纪念票根获取数量未达上限时，多次购买相同商品获得的纪念票根均会计入活动进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 首充双倍及加赠获取的[菲林底片]、菲林底片直购礼包等不适用纪念票根换算规则的其他充值方式，均不会计入活动进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 绳匠若通过游戏外充值方式（如网页充值中心等）完成充值，需在活动期间内登录游戏完成发货后，才能计入活动进度；如绳匠活动期间内完成充值后，未登录游戏完成发货，则无法计入活动进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 若通过非法手段或其他异常方式获取活动奖励，运营方有权采取扣除活动奖励等措施。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T14:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167525",
+      "is_pinned": false,
+      "content_hash": "058520a809047de46a74a917985e5dc0578170425bb04528fc26900345e3513e",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167505",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「点映返礼」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/13 05:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠购买[菲林底片]、[丽都城募]、现金[礼包]、[绳网会员]等均可获取一定数量的纪念票根，累计获取纪念票根可解锁对应档位奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可获取的纪念票根数量上限为15000。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 纪念票根为活动限时道具，仅可在本次活动期间获取与使用，活动结束后将清空。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【纪念票根换算规则说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "一、「底片选购」换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*60] - 60纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*300] - 300纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*980] - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*1980] - 1980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*3280] - 3280纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• [菲林底片*6480] - 6480纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 首充双倍及加赠获取的[菲林底片]不会计入纪念票根获取进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "二、「丽都城募」换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「成长计划」 - 680纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「典藏计划」 - 1280纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「计划升级」 - 780纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "三、「绳网会员」换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「绳网会员」*1 - 300纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 「绳网会员」剩余生效时间≥179天时，将无法续购。"
+        },
+        {
+          "type": "paragraph",
+          "text": "四、现金礼包换算规则说明"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「启明寻光奖券」*1 - 240纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「盛景邀约」限定礼盒 *1 - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「空洞初探」特别补给 *1 - 120纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「重映邀约」限定礼盒 *1 - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「丽都迎新」礼盒*1 - 60纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「诚挚邀约」礼盒*1 - 300纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「青睐邀约」礼盒*1 - 680纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「独家邀约」礼盒*1 - 980纪念票根"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 菲林底片直购礼包不会计入纪念票根获取进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动奖励】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取300纪念票根：[以太电池]*2"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取1000纪念票根：[调律校音器]*1"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取2000纪念票根：绳匠配饰[夜色魅影]&[夜色魅影]、绳匠配饰[谐律合鸣]&[星海回音]"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取4000纪念票根：[谐振核心仪]*2"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取7000纪念票根，绳匠可以从以下奖励中自选其一：S级音擎[蛛蜕遗歌]、S级音擎[狸法七变化]、S级音擎[福虓炉炉]、S级音擎[心弦夜响]、[音擎主控芯片]*4（可在「珍藏兑换」中兑换S级音擎*1）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取10000纪念票根，绳匠可以从以下奖励中自选其一：S级代理人[柚叶]、S级代理人[橘福福]、S级代理人[伊芙琳]、[特邀请柬]*2（可在「珍藏兑换」中兑换S级代理人*1）；若绳匠在领取前已可唤醒对应代理人的全部意象影画，则无法领取该代理人，需返回重新选择其他奖励"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 累计获取15000纪念票根：挽昼主题动态壁纸[静候驰骋]、挽昼主题导览套件[「闪光三重奏」·主题]&[「闪光三重奏」·挂坠]、活动专属动态名片[未眠之昼]"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 活动进度达到指定档位后，绳匠需在活动页面点击领取奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 请绳匠在3.4版本期间及时选择并领取限定S级音擎、限定S级代理人奖励；若绳匠达成奖励条件、但未在活动期间完成选择与领取，活动结束后将统一补发绳匠已达到奖励条件所对应的[音擎主控芯片]*4、[特邀请柬]*2。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【特别说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 纪念票根获取数量未达上限时，多次购买相同商品获得的纪念票根均会计入活动进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 首充双倍及加赠获取的[菲林底片]、菲林底片直购礼包等不适用纪念票根换算规则的其他充值方式，均不会计入活动进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 绳匠若通过游戏外充值方式（如网页充值中心等）完成充值，需在活动期间内登录游戏完成发货后，才能计入活动进度；如绳匠活动期间内完成充值后，未登录游戏完成发货，则无法计入活动进度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 若通过非法手段或其他异常方式获取活动奖励，运营方有权采取扣除活动奖励等措施。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T14:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167505",
+      "is_pinned": false,
+      "content_hash": "9105995b5429b8cf20376746f08424b7bdb6d6cc785fafbae56f8f924467c7b3",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167524",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "3.4版本限时频段",
+      "category": "signal",
+      "summary": "调频时段：3.4版本更新后 至 2027/01/12 14:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59，包含如下内容："
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，限定S级代理人[挽昼(燎源·锋御)]、[知更鸟(以太·防护)]的调频获取概率将大幅提升！"
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，限定S级音擎[蜃炎梦火(锋御))]、[星韵流彩(防护)]的调频获取概率将大幅提升！"
+        },
+        {
+          "type": "paragraph",
+          "text": "※详情可前往游戏内公告及调频界面查看"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T12:10:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167524",
+      "is_pinned": false,
+      "content_hash": "70d51ff02ddd10c9edf786cfa2866520dc1aeb853b74fb72e51581018826357a",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167503",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "3.4版本限时频段",
+      "category": "signal",
+      "summary": "调频时段：3.4版本更新后 至 2027/01/12 14:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59（服务器时间），包含如下内容："
+        },
+        {
+          "type": "paragraph",
+          "text": "「燃夜为昼」调频活动"
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，限定S级代理人[挽昼(燎源·锋御)]的调频获取概率将大幅提升！"
+        },
+        {
+          "type": "paragraph",
+          "text": "「蜃炎梦火」调频活动"
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，限定S级音擎[蜃炎梦火(锋御))]的调频获取概率将大幅提升！"
+        },
+        {
+          "type": "paragraph",
+          "text": "「璨光清音」调频活动"
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，限定S级代理人[知更鸟(以太·防护)]的调频获取概率将大幅提升！"
+        },
+        {
+          "type": "paragraph",
+          "text": "「星韵流彩」调频活动"
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，限定S级音擎[星韵流彩(防护)]的调频获取概率将大幅提升！"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 以上信号中，限定S级代理人与限定S级音擎均不会进入「热门卡司」常驻频段。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 「燃夜为昼」、「璨光清音」属于「独家频段」，在「燃夜为昼」、「璨光清音」频段的调频保底次数会一直累计在「独家频段」中。「独家频段」与其他频段的调频保底次数相互独立计算，互不影响。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 「蜃炎梦火」、「星韵流彩」属于「音擎频段」，在 「蜃炎梦火」、「星韵流彩」频段的调频保底次数会一直累计在「音擎频段」中。「音擎频段」与其他频段的调频保底次数相互独立计算，互不影响。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 在独家频段和音擎频段中，[S信号定制]功能允许绳匠自定义6名S级代理人/音擎作为定制代理人/音擎，并继承独家频段中非本期限定S级代理人/音擎的数据和概率机制。若调频获取的S级信号非本期限定S级代理人/音擎，则必定获得自定义的6名S级代理人/音擎之一。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 在独家频段和音擎频段中，[A概率提升]功能允许绳匠自定义2名A级代理人/音擎作为本期A级概率提升代理人/音擎，并继承之前A级概率提升代理人/音擎的数据和概率机制。如果绳匠未自定义，本期独家频段和音擎频段默认A级代理人/音擎将作为本期A级概率提升代理人/音擎。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 更多调频信息可点击调频界面左下角「详情」按钮查看。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【台前试镜 - 试玩关卡】活动"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 参与条件：绳网等级≥8级，在主线序章·幕间中解锁「活动」功能后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动时间：3.4版本更新后 ~ 2027/01/12 14:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动内容：可试用代理人[挽昼(燎源·锋御)]和[知更鸟(以太·防护)]体验关卡，首次完成关卡挑战后，可以在关卡结算界面获取奖励。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T12:10:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167503",
+      "is_pinned": false,
+      "content_hash": "ecca6bc795b23b246a6a5a638f9cf5de0d2c0d62b3b83ed83d51d151a5492c29",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167502",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "3.4版本「长日终尽」预下载开启&更新通知",
+      "category": "version",
+      "summary": "官网发布了版本内容、更新安排及相关说明。具体变动请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本预下载现已开启，绳匠可按照如下指引提前下载部分资源，在版本更新维护结束后可更快进入游戏。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【预下载时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/11/30 12:00 (UTC+8) ~ 2026/12/02 05:50 (UTC+8)"
+        },
+        {
+          "type": "paragraph",
+          "text": "【预下载说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PC端"
+        },
+        {
+          "type": "paragraph",
+          "text": "预下载资源包体大小约 7 GB。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● 移动端（安卓端及iOS端）"
+        },
+        {
+          "type": "paragraph",
+          "text": "预下载资源包体大小约 4 GB。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PS5™或PS5™ Pro"
+        },
+        {
+          "type": "paragraph",
+          "text": "预下载资源包体大小约 38 GB。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● Xbox Series X|S"
+        },
+        {
+          "type": "paragraph",
+          "text": "预下载资源包体大小约 24 GB。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※由于下载资源较大，还请绳匠预留充分的设备空间，并在Wi-Fi环境下进行下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※客户端安装的语音包会影响预下载所需空间大小。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【预下载方式】"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PC端"
+        },
+        {
+          "type": "paragraph",
+          "text": "打开HoYoPlay，「开始游戏」按钮左边将出现「预下载」图标，点击图标即可开始下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※PC端预下载的过程中，绳匠可以继续体验游戏。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● 移动端（安卓端及iOS端）"
+        },
+        {
+          "type": "paragraph",
+          "text": "打开游戏，点击登录界面右下角「资源预下载」图标，即可开始下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※移动端预下载的过程中，无法体验游戏。请绳匠合理安排预下载时间。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PS5™或PS5™ Pro"
+        },
+        {
+          "type": "paragraph",
+          "text": "启动《绝区零》后，若设备预留储存空间充足，设备会在一段时间内自动开始《绝区零》游戏的预下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※PS5™或PS5™ Pro预下载的过程中，绳匠可以继续体验游戏。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● Xbox Series X|S"
+        },
+        {
+          "type": "paragraph",
+          "text": "启动《绝区零》后，若设备预留储存空间充足，设备会在一段时间内自动开始《绝区零》游戏的预下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳匠也可前往Xbox Series X|S系统主界面 > “我的游戏和应用” > “管理”> 在“更新”页面进行《绝区零》游戏的预下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※Xbox Series X|S预下载的过程中，绳匠可以继续体验游戏。"
+        },
+        {
+          "type": "paragraph",
+          "text": "此外，制作组预计将于近期进行版本更新维护，维护期间无法登录游戏，请绳匠留意游戏更新相关信息。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【版本更新时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/02 06:00 (UTC+8) 开始，预计需要5个小时。"
+        },
+        {
+          "type": "paragraph",
+          "text": "新版本玩法、优化、问题修复及补偿等详细说明，请查看后续发布的版本更新说明。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【版本更新补偿说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "停服更新补偿：菲林*300"
+        },
+        {
+          "type": "paragraph",
+          "text": "停服更新补偿范围：2026/12/02 06:00 (UTC+8) 前绳网等级≥4级的绳匠。"
+        },
+        {
+          "type": "paragraph",
+          "text": "停服更新补偿将于版本更新完成后通过游戏内邮件形式发放，领取时间截止至3.4版本结束前。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【更新方式】"
+        },
+        {
+          "type": "paragraph",
+          "text": "版本更新维护开始后，绳匠可依照游戏内指引进行更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PC端"
+        },
+        {
+          "type": "paragraph",
+          "text": "关闭游戏后，重启启动器并点击更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● 安卓端"
+        },
+        {
+          "type": "paragraph",
+          "text": "进入游戏后，按照游戏内弹窗提示完成更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● iOS端"
+        },
+        {
+          "type": "paragraph",
+          "text": "进入App Store，点击更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PS5™或PS5™ Pro"
+        },
+        {
+          "type": "paragraph",
+          "text": "打开PS5™或PS5™ Pro主屏幕 > 高亮显示绝区零 > 按下您控制器上的OPTIONS按钮 > 选择检查更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● Xbox Series X|S"
+        },
+        {
+          "type": "paragraph",
+          "text": "打开Xbox Series X|S系统主界面 > “我的游戏和应用” > “管理”> 在“更新”页面点击《绝区零》并确认升级。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T12:05:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167502",
+      "is_pinned": false,
+      "content_hash": "d1aa33dd40aced4349ee4a9de19277ad8a0968ee5e163d390aca2b12e0d5a33a",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167523",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "3.4版本「长日终尽」预下载开启&更新通知",
+      "category": "version",
+      "summary": "官网发布了版本内容、更新安排及相关说明。具体变动请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本预下载现已开启，绳匠可按照如下指引提前下载部分资源，在版本更新维护结束后更快进入游戏。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【预下载时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/11/30 12:00 ~ 2026/12/02 05:50"
+        },
+        {
+          "type": "paragraph",
+          "text": "【预下载说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PC端"
+        },
+        {
+          "type": "paragraph",
+          "text": "预下载资源包体大小约 7GB。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● 移动端（安卓端及iOS端）"
+        },
+        {
+          "type": "paragraph",
+          "text": "预下载资源包体大小约 4GB。"
+        },
+        {
+          "type": "paragraph",
+          "text": "由于下载资源较大，还请绳匠预留充分的设备空间，并在Wi-Fi环境下进行下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※客户端安装的语音包会影响预下载所需空间大小。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【预下载方式】"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PC端"
+        },
+        {
+          "type": "paragraph",
+          "text": "打开米哈游启动器，「开始游戏」按钮左边将出现「预下载」图标，点击图标即可开始下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※PC端预下载的过程中，绳匠可以继续体验游戏。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● 移动端（安卓端及iOS端）"
+        },
+        {
+          "type": "paragraph",
+          "text": "打开游戏，点击登录界面右下角「资源预下载」图标，即可开始下载。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※移动端预下载的过程中，无法体验游戏。请绳匠合理安排预下载时间。"
+        },
+        {
+          "type": "paragraph",
+          "text": "此外，制作组预计将于近期进行版本更新维护，维护期间无法登录游戏，请绳匠留意游戏更新相关信息。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【版本更新时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/02 06:00 开始，预计需要5个小时。"
+        },
+        {
+          "type": "paragraph",
+          "text": "新版本玩法、优化、问题修复及补偿等详细说明，请查看后续发布的版本更新说明。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【版本更新补偿说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "停服更新补偿：菲林*300"
+        },
+        {
+          "type": "paragraph",
+          "text": "停服更新补偿范围：2026/12/02 06:00 前绳网等级≥4级的绳匠。"
+        },
+        {
+          "type": "paragraph",
+          "text": "停服更新补偿将于版本更新完成后通过游戏内邮件形式发放，领取时间截止至3.4版本结束前。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【更新方式】"
+        },
+        {
+          "type": "paragraph",
+          "text": "版本更新维护开始后，绳匠可依照游戏内指引进行更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● PC端"
+        },
+        {
+          "type": "paragraph",
+          "text": "关闭游戏后，重启启动器并点击更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● 安卓端"
+        },
+        {
+          "type": "paragraph",
+          "text": "进入游戏后，按照游戏内弹窗提示完成更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "● iOS端"
+        },
+        {
+          "type": "paragraph",
+          "text": "进入App Store，点击更新。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-11-30T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167523",
+      "is_pinned": false,
+      "content_hash": "e2273855207e3cc14227546b02fed24ebdcf0c3d9fc94325279af306c7ec8f2c",
+      "ingest": "feed"
+    },
     {
       "id": "mihoyo-167481",
       "source": "mihoyo",
