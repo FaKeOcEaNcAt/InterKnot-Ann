@@ -1,7 +1,518 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-11-30T21:29:31+08:00",
+  "last_changed_sync": "2026-12-02T06:36:30+08:00",
   "items": [
+    {
+      "id": "mihoyo-167558",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「潜能预演·惊雷飞羽」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/13 05:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/13 05:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可使用指定队伍阵容，重复体验代理人激发潜能前的试玩关卡「磨合练习」与激发潜能后的试玩关卡「潜能预演」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 试玩关卡中，队伍阵容和代理人的音擎驱动盘搭配无法修改。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动奖励】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 首次达成「潜能预演」关卡挑战后，可以在关卡结算界面自动领取潜能试玩关卡奖励；各潜能试玩关卡奖励在活动期间仅可领取1次。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:40:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167558",
+      "is_pinned": false,
+      "content_hash": "e785a9adddb8caeca0e63d1af17fc60786a0b0a560272bf73b72ce722efa96cf",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167536",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「潜能预演·惊雷飞羽」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/13 05:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/13 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可使用指定队伍阵容，重复体验代理人激发潜能前的试玩关卡「磨合练习」与激发潜能后的试玩关卡「潜能预演」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 试玩关卡中，队伍阵容和代理人的音擎驱动盘搭配无法修改。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动奖励】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 首次达成「潜能预演」关卡挑战后，可以在关卡结算界面自动领取潜能试玩关卡奖励；各潜能试玩关卡奖励在活动期间仅可领取1次。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:40:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167536",
+      "is_pinned": false,
+      "content_hash": "29d26b230fc63ffa4d31cda492b6957026ed58375820b0bf060c1ec0b56a319b",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167535",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「卓越搭档」上新说明",
+      "category": "other",
+      "summary": "这条资讯来自《绝区零》官网。完整内容请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "「卓越搭档」上新！3.4版本更新后，S级邦布[梦游布]将永久加入邦布频段。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【调频说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 在邦布频段进行调频前，绳匠须在本频段中指定1个S级邦布，当调频获得S级邦布时，必定为所指定的S级邦布。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 绳匠指定S级邦布后，可随时更换目标，已调频次数不会重置，保底将会继承。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 本频段属于「邦布频段」，在本频段中的调频保底次数会一直累计在「邦布频段」中。「邦布频段」与其他频段的调频保底次数相互独立计算，互不影响。"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 更多调频信息可点击调频界面左下角「详情」按钮进行查看。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:30:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167535",
+      "is_pinned": false,
+      "content_hash": "bab428951cc6918edf0dcedcd14a50d707923f1ef015aed8b5dd38ec674d7276",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167557",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "3.4版本「丽都城募」说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/11 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，绳匠可以在「丽都城募」中，通过提升城募等级获取丰厚奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "解锁「成长计划」，更可立即获得[菲林]*680与专属头像[星海携行]。解锁「典藏计划」，还可额外立即获得[菲林]*208、「导览套件」、[音擎主控芯片]、[谐振核心仪]与[以太电池]奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "解锁「成长计划」或「典藏计划」后通过提升城募等级还可获得专属名片[星际冒险之旅]、[音擎主控芯片]、[谐振核心仪]、[「仓鼠笼」访问器]、养成材料等奖励！其中养成材料奖励绳匠可自选类型进行获取。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/11 03:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 2027/01/11 02:59将关闭本次活动中「成长计划」「典藏计划」「计划升级」的购买，购买关闭后绳匠仍可完成成长任务并领取奖励，请绳匠留意可购买时间和活动时间。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "在主线第一章「猫的失物」中解锁「实战模拟室」后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 每期「丽都城募」开启后，「基础方案」将自动解锁。绳匠可以通过完成「成长任务」获取城募经验，提高城募等级，获取更多奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 已解锁「成长计划」的绳匠，如有需要，可通过购买「计划升级」升级至「典藏计划」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 详细规则请前往游戏内「丽都城募」查看。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:20:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167557",
+      "is_pinned": false,
+      "content_hash": "38cdc27521997641ad1f63ef2ed918006aed6d1e3af41e45279808fb9416b626",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167534",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "3.4版本「丽都城募」说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/11 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "亲爱的绳匠："
+        },
+        {
+          "type": "paragraph",
+          "text": "活动期间，绳匠可以在「丽都城募」中，通过提升城募等级获取丰厚奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "解锁「成长计划」，更可立即获得[菲林]*680与专属头像[星海携行]。解锁「典藏计划」，还可额外立即获得[菲林]*208、「导览套件」、[音擎主控芯片]、[谐振核心仪]与[以太电池]奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "解锁「成长计划」或「典藏计划」后通过提升城募等级还可获得专属名片[星际冒险之旅]、[音擎主控芯片]、[谐振核心仪]、[「仓鼠笼」访问器]、养成材料等奖励！其中养成材料奖励绳匠可自选类型进行获取。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/11 03:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "※ 2027/01/11 02:59（服务器时间）将关闭本次活动中「成长计划」「典藏计划」「计划升级」的购买，购买关闭后绳匠仍可完成成长任务并领取奖励，请绳匠留意可购买时间和活动时间。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "在主线第一章「猫的失物」中解锁「实战模拟室」后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 每期「丽都城募」开启后，「基础方案」将自动解锁。绳匠可以通过完成「成长任务」获取城募经验，提高城募等级，获取更多奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 已解锁「成长计划」的绳匠，如有需要，可通过购买「计划升级」升级至「典藏计划」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 详细规则请前往游戏内「丽都城募」查看。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:20:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167534",
+      "is_pinned": false,
+      "content_hash": "d91d1765fcaf6f6b2273f34b0e9926d63b9815eab64a756a4f7395bdc7373c63",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167555",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「全新放送」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/12 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/12 03:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥5级，完成主线序章「兔与绳」并解锁「活动」功能后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「全新放送」活动期间，累计登录7天即可获得[加密母带]*10！"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:10:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167555",
+      "is_pinned": false,
+      "content_hash": "c955c933622aa5d62c57ff90fbaf24f8c44c2089dd1c6bbe2ac22cd24301aca0",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167533",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「全新放送」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/01/12 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/01/12 03:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥5级，完成主线序章「兔与绳」并解锁「活动」功能后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「全新放送」活动期间，累计登录7天即可获得[加密母带]*10！"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:10:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167533",
+      "is_pinned": false,
+      "content_hash": "a20be7a3660ba9d2369ed44a06a772c441990f52b77f69a3fd62d0f6f3825357",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167550",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「特别访客」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/02/24 05:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/02/24 05:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥5级，完成主线序章「兔与绳」并解锁「活动」功能后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「特别访客」活动期间，登录即可获取限定S级代理人[知更鸟]，并同时获取可提升代理人至40级的养成补给、驱动盘「云岿如我」二件套和「雪兔梦游仙境」四件套！"
+        },
+        {
+          "type": "paragraph",
+          "text": "※活动中获得的驱动盘将在获得时默认锁定（手动解锁后可以使用拆解功能），主属性均为代理人的推荐属性。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167550",
+      "is_pinned": false,
+      "content_hash": "700488585a270e5700c205b536768a61275b1196de10e6011b4b3245004e6ef8",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167532",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「特别访客」活动说明",
+      "category": "event",
+      "summary": "活动时段：3.4版本更新后 至 2027/02/24 05:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "3.4版本更新后 ~ 2027/02/24 05:59（UTC+8）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥5级，完成主线序章「兔与绳」并解锁「活动」功能后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「特别访客」活动期间，登录即可获取限定S级代理人[知更鸟]，并同时获取可提升代理人至40级的养成补给、驱动盘「云岿如我」二件套和「雪兔梦游仙境」四件套！"
+        },
+        {
+          "type": "paragraph",
+          "text": "※活动中获得的驱动盘将在获得时默认锁定（手动解锁后可以使用拆解功能），主属性均为代理人的推荐属性。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T16:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167532",
+      "is_pinned": false,
+      "content_hash": "11d4a10234929c469381358cc52474b696888f4148e3159c2dba20394fe4e2a1",
+      "ingest": "feed"
+    },
+    {
+      "id": "mihoyo-167548",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "丽都修葺漫谈Vol.17丨全新玩法与系统优化篇",
+      "category": "system",
+      "summary": "官网发布了系统调整、适配或问题修复说明。具体内容请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "绳匠们好！本期为大家带来的是3.4版本的全新玩法与系统优化情报，一起来看看吧！"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T14:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167548",
+      "is_pinned": false,
+      "content_hash": "bf2f4283ae635f917e109360f857f67e47b8f21b0cd0b3efd9c0f6e3aed33766",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167531",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "丽都修葺漫谈Vol.17丨全新玩法与系统优化篇",
+      "category": "system",
+      "summary": "官网发布了系统调整、适配或问题修复说明。具体内容请查看官方原文。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "绳匠们好！"
+        },
+        {
+          "type": "paragraph",
+          "text": "本期为大家带来的是3.4版本的全新玩法与系统优化情报，一起来看看吧！"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-01T14:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167531",
+      "is_pinned": false,
+      "content_hash": "8dc33da4b00e74ba78b63bb3a6e5b3dac76b2b9f9967e31a72a4c65201cff37f",
+      "ingest": "feed"
+    },
     {
       "id": "mihoyo-167543",
       "source": "mihoyo",
