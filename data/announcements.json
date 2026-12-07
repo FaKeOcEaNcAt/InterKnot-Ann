@@ -1,7 +1,109 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-12-03T01:50:49+08:00",
+  "last_changed_sync": "2026-12-07T12:36:45+08:00",
   "items": [
+    {
+      "id": "mihoyo-167673",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「畅所欲言茶话会!」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/12/09 10:00 至 2027/01/04 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/09 10:00~2027/01/04 03:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥20级，完成主线第一章·幕间后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可以前往片刻闲，与三位挽昼一起邀请罗斯凯利法的各位伙伴、举行交流谈心的茶会，增加对彼此的了解。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动包含「目标是茶会主理人！」、「德蕾琪娜的茶会」、「艾尔妲的茶会」、「林德薇恩的茶会」、「挽昼们的茶会」共5个委托事件，完成前一委托事件并达到指定时间后，即可解锁下一事件。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 完成活动委托，即可获得活动专属名片[茶话会主理人]、[菲林]和各类养成材料奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-07T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/167673",
+      "is_pinned": false,
+      "content_hash": "05e61ceafcd7e3784cd0a00100f1c92b3ec6d239c48bb0ee9e68042f8ffe1d93",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-167653",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「畅所欲言茶话会!」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/12/09 10:00 至 2027/01/04 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/09 10:00（服务器时间）~2027/01/04 03:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥20级，完成主线第一章·幕间后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可以前往片刻闲，与三位挽昼一起邀请罗斯凯利法的各位伙伴、举行交流谈心的茶会，增加对彼此的了解。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动包含「目标是茶会主理人！」、「德蕾琪娜的茶会」、「艾尔妲的茶会」、「林德薇恩的茶会」、「挽昼们的茶会」共5个委托事件，完成前一委托事件并达到指定时间后，即可解锁下一事件。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 完成活动委托，即可获得活动专属名片[茶话会主理人]、[菲林]和各类养成材料奖励。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-07T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167653",
+      "is_pinned": false,
+      "content_hash": "53837ace2edcead15a427ca957eda1219ca494564b097ab32701abd3ca141f20",
+      "ingest": "feed"
+    },
     {
       "id": "mihoyo-167570",
       "source": "mihoyo",
