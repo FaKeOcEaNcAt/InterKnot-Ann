@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-12-07T12:36:45+08:00",
+  "last_changed_sync": "2026-12-09T22:46:05+08:00",
   "items": [
     {
       "id": "mihoyo-167673",
@@ -1697,7 +1697,7 @@
         },
         {
           "type": "paragraph",
-          "text": "完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。"
+          "text": "完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[丽都新晋大明星！]、[菲林]和各类养成材料奖励。"
         },
         {
           "type": "paragraph",
@@ -2530,10 +2530,10 @@
       ],
       "images": [],
       "published_at": "2026-12-02T07:00:00+08:00",
-      "updated_at": null,
+      "updated_at": "2026-12-09T22:46:05+08:00",
       "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167559",
       "is_pinned": false,
-      "content_hash": "9948c43497b47e25d4eed5ba0796b1a902e0d5dca82c43d0662544d256c71eb9",
+      "content_hash": "997feaec99781c0b71c361fbad8dcd5d6fc9f98069a8915931aa04f3cb2ac3f4",
       "ingest": "feed"
     },
     {
@@ -3146,7 +3146,7 @@
         },
         {
           "type": "paragraph",
-          "text": "• 完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。"
+          "text": "• 完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[丽都新晋大明星！]、[菲林]和各类养成材料奖励。"
         },
         {
           "type": "paragraph",
@@ -3167,10 +3167,10 @@
       ],
       "images": [],
       "published_at": "2026-11-30T19:30:00+08:00",
-      "updated_at": null,
+      "updated_at": "2026-12-09T22:46:05+08:00",
       "source_url": "https://zenless.hoyoverse.com/zh-cn/news/167527",
       "is_pinned": false,
-      "content_hash": "a1813406f58f537223f3613884ea0c09c35e155e9c9d286062012018f61fe48b",
+      "content_hash": "cc2e0861cacddda9bc414e8dc817e57f88c8ec024ad631e8e6d8a1ce8f8575ed",
       "ingest": "feed"
     },
     {
