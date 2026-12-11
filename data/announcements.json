@@ -1,7 +1,101 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-12-09T22:46:05+08:00",
+  "last_changed_sync": "2026-12-11T18:54:20+08:00",
   "items": [
+    {
+      "id": "mihoyo-168305",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「先遣赏金-区域巡防」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/12/14 04:00 至 2026/12/19 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/14 04:00~2026/12/19 03:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥21级并完成绳网声望晋升任务「绳之道I」，且解锁「区域巡防」后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「先遣赏金-区域巡防」活动期间，绳匠进入「区域巡防」，挑战并通过任意关卡即可获得双倍奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，每日可增益2场挑战，增益效果将在每日04:00重置。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-11T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/168305",
+      "is_pinned": false,
+      "content_hash": "77342fd7362d0ba2f4c724056c515c20d61f5bd1d03594b9efab215b4c0b048e",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-168277",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「先遣赏金-区域巡防」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/12/14 04:00 至 2026/12/19 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/14 04:00（服务器时间）~2026/12/19 03:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥21级并完成绳网声望晋升任务「绳之道I」，且解锁「区域巡防」后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 「先遣赏金-区域巡防」活动期间，绳匠进入「区域巡防」，挑战并通过任意关卡即可获得双倍奖励！"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，每日可增益2场挑战，增益效果将在每日04:00（服务器时间）重置。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-11T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/168277",
+      "is_pinned": false,
+      "content_hash": "11b75ba13da3e2eeec0a16f6d505d119661494d20c61d159aab3cd7bd44f481d",
+      "ingest": "feed"
+    },
     {
       "id": "mihoyo-167673",
       "source": "mihoyo",
