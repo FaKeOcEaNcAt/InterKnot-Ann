@@ -1,7 +1,117 @@
 {
   "schema": 1,
-  "last_changed_sync": "2026-12-11T18:54:20+08:00",
+  "last_changed_sync": "2026-12-14T18:59:39+08:00",
   "items": [
+    {
+      "id": "mihoyo-168330",
+      "source": "mihoyo",
+      "source_uid": "273",
+      "title": "「心意不可思议！」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/12/16 10:00 至 2027/01/04 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/16 10:00~2027/01/04 03:59"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥20级，完成主线第一章·幕间后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可以前往奥蕾莉亚学院的「策划活动的女学生」处参与活动。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动中，在「策划活动的女学生」处总计可查看14封「心笺留言」；绳匠每天登录游戏，即可立即查看其中的1封；每日首次消耗电量可以获得1张[心意卡]，消耗1张[心意卡]可以再查看1封「心笺留言」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 查看「心笺留言」和对应的头像徽章时，可以获得其所相应的[心意赠礼]，不同留言对应的[心意赠礼]也各不相同；赠礼的详细内容可以在活动界面左下角查看。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 查看「心笺留言」，即可获得[菲林]、[邦布券]和各类养成材料奖励。"
+        },
+        {
+          "type": "paragraph",
+          "text": "—— 欢迎来到罗斯凯利法！——"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-14T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zzz.mihoyo.com/news/168330",
+      "is_pinned": false,
+      "content_hash": "9095a0192c485abd190c71a383301d52dd91c46c868c6e463d8e44720a3f619a",
+      "ingest": "feed"
+    },
+    {
+      "id": "hoyo-168282",
+      "source": "hoyoverse",
+      "source_uid": "288",
+      "title": "「心意不可思议！」活动说明",
+      "category": "event",
+      "summary": "活动时段：2026/12/16 10:00 至 2027/01/04 03:59（服务器时间）。",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "【活动时间】"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026/12/16 10:00（服务器时间）~2027/01/04 03:59（服务器时间）"
+        },
+        {
+          "type": "paragraph",
+          "text": "【参与条件】"
+        },
+        {
+          "type": "paragraph",
+          "text": "绳网等级≥20级，完成主线第一章·幕间后即可参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "【活动说明】"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动期间，绳匠可以前往奥蕾莉亚学院的「策划活动的女学生」处参与活动。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 活动中，在「策划活动的女学生」处总计可查看14封「心笺留言」；绳匠每天登录游戏，即可立即查看其中的1封；每日首次消耗电量可以获得1张[心意卡]，消耗1张[心意卡]可以再查看1封「心笺留言」。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 查看「心笺留言」和对应的头像徽章时，可以获得其所相应的[心意赠礼]，不同留言对应的[心意赠礼]也各不相同；赠礼的详细内容可以在活动界面左下角查看。"
+        },
+        {
+          "type": "paragraph",
+          "text": "• 查看「心笺留言」，即可获得[菲林]、[邦布券]和各类养成材料奖励。"
+        }
+      ],
+      "images": [],
+      "published_at": "2026-12-14T12:00:00+08:00",
+      "updated_at": null,
+      "source_url": "https://zenless.hoyoverse.com/zh-cn/news/168282",
+      "is_pinned": false,
+      "content_hash": "eb83126c0fadf29cfa9c28d93d7a80ec261efa3c05a5186f8e8f9fa2f13c20fe",
+      "ingest": "feed"
+    },
     {
       "id": "mihoyo-168305",
       "source": "mihoyo",
